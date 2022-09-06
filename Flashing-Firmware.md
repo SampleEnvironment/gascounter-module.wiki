@@ -1,0 +1,1 @@
+For flashing Firmware onto the device you will either need a standalone `*.elf` file or functioning developmentent Environment for the *gascounter module*
