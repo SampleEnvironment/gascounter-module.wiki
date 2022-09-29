@@ -1,5 +1,12 @@
 For flashing Firmware onto the device you will either need a standalone `*.elf` file or functioning developmentent Environment for the *gascounter module*.
 
+## Development Environment
+1. Start Microchip Studio
+2. Connect the power debugger via the 6-Pin connector and adapter to the gascounter modul.
+![Uploading flashFirmware.JPG…]()
+
+
+
 ## Standalone `.elf` File
 In the following, a step-by-step guide using a Windows computer:
 1.	Install [Microship Studio ](https://www.microchip.com/en-us/development-tools-tools-and-software/microchip-studio-for-avr-and-sam-devices)
@@ -23,4 +30,7 @@ confirmation in the command prompt window:
 
 8.	The firmware has now been updated and the gascounter module can be reassembled.
 
-## Dev Environment
+
+
+
+
