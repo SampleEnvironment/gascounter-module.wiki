@@ -2,8 +2,9 @@ For flashing Firmware onto the device you will either need a standalone `*.elf` 
 
 ## Development Environment
 1. Start Microchip Studio
-2. Connect the power debugger via the 6-Pin connector and adapter to the gascounter modul.
-![Uploading flashFirmware.JPG…]()
+2. Choose appropriate buildconfiguration
+3. Connect the power debugger via the 6-Pin connector and adapter to the gascounter modul.
+
 
 
 
