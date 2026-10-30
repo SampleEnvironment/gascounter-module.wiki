@@ -1,1 +1,1 @@
-Welcome to the gascounter-module wiki!
+[Gascounter Module – Server Communication API](Gascounter Module – Server Communication API)
