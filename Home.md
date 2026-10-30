@@ -1,1 +1,1 @@
-[Gascounter Module – Server Communication API](Gascounter Module – Server Communication API)
+[Gascounter Module – Server Communication API](Gascounter-Module-–-Server-Communication-API)
